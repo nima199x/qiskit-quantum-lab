@@ -32,3 +32,7 @@ Thumbs.db
 *.jpg
 *.svg
 qiskit_output/
+
+# ...except the images used in the README
+!docs/images/
+!docs/images/*.pngqiskit_output/
