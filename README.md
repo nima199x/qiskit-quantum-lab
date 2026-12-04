@@ -16,6 +16,7 @@ qiskit-quantum-lab/
 ├── algorithms/           # Quantum algorithms
 │   ├── deutsch.py
 │   ├── deutsch_jozsa.py
+│   ├── bernstein_vazirani.py
 │   ├── grover.py
 │   ├── teleportation.py
 │   ├── qft.py
@@ -45,6 +46,7 @@ qiskit-quantum-lab/
 | `basics/cnot_bell_state.py` | Entanglement | Builds a Bell state using H + CNOT, producing correlated `00`/`11` outcomes. |
 | `algorithms/deutsch.py` | Deutsch's Algorithm | Determines whether a function is constant or balanced using a single circuit evaluation. |
 | `algorithms/deutsch_jozsa.py` | Deutsch-Jozsa Algorithm | Generalizes Deutsch to n input qubits, with constant and balanced oracles. |
+| `algorithms/bernstein_vazirani.py` | Bernstein-Vazirani Algorithm | Recovers a hidden n-bit string with a single oracle query using phase kickback. |
 | `algorithms/grover.py` | Grover's Algorithm | Searches for one or more marked bitstrings among 2^n items using an oracle and a diffuser, with the optimal number of iterations. |
 | `algorithms/teleportation.py` | Quantum Teleportation | Transfers an arbitrary qubit state using a Bell pair and two classical bits, and verifies the result. |
 | `algorithms/qft.py` | Quantum Fourier Transform | Builds the n-qubit QFT and its inverse, and uses the inverse QFT to recover a hidden frequency. |
@@ -148,6 +150,7 @@ python -m basics.first_quantum
 python -m basics.cnot_bell_state
 python -m algorithms.deutsch
 python -m algorithms.deutsch_jozsa
+python -m algorithms.bernstein_vazirani
 python -m algorithms.grover
 python -m algorithms.teleportation
 python -m algorithms.qft
@@ -178,6 +181,7 @@ pytest
 - [x] Quantum Fourier Transform
 - [x] Quantum Phase Estimation
 - [x] Shor's Algorithm (demonstrated on N = 15)
+- [x] Bernstein-Vazirani Algorithm
 
 ## License
 
