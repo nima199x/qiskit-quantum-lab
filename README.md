@@ -21,12 +21,14 @@ qiskit-quantum-lab/
 │   ├── teleportation.py
 │   ├── qft.py
 │   ├── qpe.py
-│   └── shor.py
+│   ├── shor.py
+│   └── noise_demo.py
 ├── exercises/            # Practice exercises
 │   ├── exam1.py
 │   └── exam2.py
 ├── utils/                # Shared helper functions
-│   └── runner.py
+│   ├── runner.py
+│   └── noise.py
 ├── scripts/              # Helper scripts
 │   └── make_figures.py   # Generates the images in docs/images/
 ├── docs/images/          # Circuit diagrams and result histograms
@@ -52,6 +54,8 @@ qiskit-quantum-lab/
 | `algorithms/qft.py` | Quantum Fourier Transform | Builds the n-qubit QFT and its inverse, and uses the inverse QFT to recover a hidden frequency. |
 | `algorithms/qpe.py` | Quantum Phase Estimation | Estimates the eigenphase of a phase gate with t counting qubits and the inverse QFT. |
 | `algorithms/shor.py` | Shor's Algorithm | Factors N = 15: quantum period finding (phase estimation on modular multiplication) plus classical continued fractions and gcd. |
+| `algorithms/noise_demo.py` | Noise simulation | Runs Bell, Grover and Bernstein-Vazirani with growing noise and compares their success rates. |
+| `utils/noise.py` | Noise model | Builds Aer noise models with depolarizing gate errors and readout errors, scaled by one factor. |
 | `exercises/exam1.py` | Circuit inspection | Builds a simple circuit and prints its structure without running it. |
 | `exercises/exam2.py` | Superposition | Basic single-qubit measurement exercise. |
 
@@ -156,6 +160,7 @@ python -m algorithms.teleportation
 python -m algorithms.qft
 python -m algorithms.qpe
 python -m algorithms.shor
+python -m algorithms.noise_demo
 python -m exercises.exam2
 ```
 
@@ -182,6 +187,7 @@ pytest
 - [x] Quantum Phase Estimation
 - [x] Shor's Algorithm (demonstrated on N = 15)
 - [x] Bernstein-Vazirani Algorithm
+- [x] Noise simulation (depolarizing and readout errors)
 
 ## License
 
